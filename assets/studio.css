@@ -427,12 +427,11 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-offset:4px}
   .js .partner-group {
     display: flex;
     flex: 0 0 auto;
-    min-width: min(var(--max), 100vw);
-    min-width: 100cqi;
+    width: max-content;
     padding-inline-end: var(--partner-gap);
   }
   .js .partner-group--repeat { display: flex; }
-  .js .partner-card { flex: 1 0 152px; }
+  .js .partner-card { flex: 0 0 auto; width: 152px; }
 }
 
 @keyframes partner-loop {

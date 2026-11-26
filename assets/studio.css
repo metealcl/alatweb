@@ -611,3 +611,14 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-offset:4px}
   .demo-nav { gap: 6px; }
   .demo-nav button { font-size: 12px; }
 }
+
+.case-cover--logo {
+  place-items: center;
+  background: #fff;
+}
+.case-cover--logo img {
+  width: 80%;
+  height: 80%;
+  min-height: 0;
+  object-fit: contain;
+}
